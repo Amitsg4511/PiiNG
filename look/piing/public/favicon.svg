@@ -1,0 +1,21 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="64" fill="#020304"/>
+  <rect x="28" y="28" width="200" height="200" rx="52" fill="#050708" stroke="rgba(66,232,247,0.18)"/>
+  <circle cx="96" cy="78" r="16" fill="#8CF5FF"/>
+  <circle cx="160" cy="78" r="16" fill="#FF8A3D"/>
+  <rect x="84" y="100" width="24" height="84" rx="12" fill="#8CF5FF"/>
+  <rect x="148" y="100" width="24" height="84" rx="12" fill="#FF8A3D"/>
+  <path d="M58 170C58 144.595 78.5949 124 104 124H110C135.405 124 156 144.595 156 170V178C156 183.523 151.523 188 146 188H68C62.4772 188 58 183.523 58 178V170Z" fill="url(#leftGlow)" fill-opacity="0.75"/>
+  <path d="M100 170C100 144.595 120.595 124 146 124H152C177.405 124 198 144.595 198 170V178C198 183.523 193.523 188 188 188H110C104.477 188 100 183.523 100 178V170Z" fill="url(#rightGlow)" fill-opacity="0.78"/>
+  <path d="M174 92C191.673 92 206 106.327 206 124V128C206 145.673 191.673 160 174 160H170V148H174C185.046 148 194 139.046 194 128V124C194 112.954 185.046 104 174 104H168V92H174Z" fill="#D9F7FB"/>
+  <defs>
+    <linearGradient id="leftGlow" x1="58" y1="124" x2="156" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8CF5FF"/>
+      <stop offset="1" stop-color="#42E8F7" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="rightGlow" x1="100" y1="124" x2="198" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A3D"/>
+      <stop offset="1" stop-color="#FF8A3D" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+</svg>
