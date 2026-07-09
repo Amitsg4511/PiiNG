@@ -663,6 +663,303 @@ button {
     box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
 }
 
+.profile-modal {
+    width: min(100%, 460px);
+}
+
+.profile-body {
+    display: grid;
+    gap: 18px;
+    padding: 18px;
+}
+
+.profile-summary {
+    display: grid;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: color-mix(in srgb, var(--panel-strong) 80%, transparent 20%);
+}
+
+.profile-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--muted);
+}
+
+.profile-row strong {
+    color: var(--cyan-strong);
+    text-align: right;
+}
+
+.profile-password-form {
+    display: grid;
+    gap: 14px;
+}
+
+.profile-password-form h4 {
+    margin: 0;
+    color: var(--cyan-strong);
+    font-size: 1rem;
+}
+
+.logout-button {
+    height: 44px;
+    border: 1px solid color-mix(in srgb, var(--orange) 28%, var(--line) 72%);
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--orange) 10%, transparent 90%);
+    color: var(--orange);
+    font-weight: 650;
+}
+
+.logout-button:hover {
+    background: color-mix(in srgb, var(--orange) 16%, transparent 84%);
+}
+
+.auth-shell {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background:
+        radial-gradient(
+            circle at top left,
+            color-mix(in srgb, var(--cyan) 12%, transparent 88%),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            color-mix(in srgb, var(--orange) 12%, transparent 88%),
+            transparent 28%
+        ),
+        var(--bg);
+}
+
+.auth-layout {
+    width: min(100%, 1100px);
+    display: grid;
+    gap: 24px;
+}
+
+.auth-hero,
+.auth-card {
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    background: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--panel-soft) 92%, transparent 8%),
+        var(--panel)
+    );
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+.auth-hero {
+    padding: 32px;
+}
+
+.auth-badge {
+    display: inline-flex;
+    align-items: center;
+    height: 32px;
+    padding: 0 12px;
+    margin-bottom: 18px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--cyan-strong);
+    background: color-mix(in srgb, var(--cyan) 8%, transparent 92%);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.auth-title {
+    margin: 22px 0 12px;
+    color: var(--cyan-strong);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+.auth-copy,
+.auth-card-copy p,
+.auth-switch {
+    color: var(--muted);
+}
+
+.auth-copy {
+    max-width: 54ch;
+    margin: 0;
+    font-size: 1rem;
+}
+
+.auth-points {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.auth-point {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 18px;
+    background: color-mix(in srgb, var(--panel-soft) 90%, transparent 10%);
+    color: var(--text);
+}
+
+.auth-point span {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--cyan) 14%, transparent 86%);
+    color: var(--cyan-strong);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.auth-card {
+    width: min(100%, 460px);
+    margin: 0 auto;
+    padding: 28px;
+}
+
+.auth-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.auth-tab,
+.auth-submit,
+.auth-switch-button {
+    transition:
+        background 160ms ease,
+        color 160ms ease,
+        border-color 160ms ease,
+        transform 160ms ease,
+        box-shadow 160ms ease;
+}
+
+.auth-tab {
+    height: 48px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 650;
+}
+
+.auth-tab:hover,
+.auth-tab.active {
+    background: color-mix(in srgb, var(--cyan) 10%, transparent 90%);
+    border-color: color-mix(in srgb, var(--cyan) 36%, var(--line) 64%);
+    color: var(--cyan-strong);
+}
+
+.auth-card-copy h2 {
+    margin: 0;
+    color: var(--cyan-strong);
+    font-size: 1.4rem;
+}
+
+.auth-card-copy p {
+    margin: 8px 0 0;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.auth-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.auth-field span {
+    color: var(--text);
+    font-size: 0.92rem;
+    font-weight: 550;
+}
+
+.auth-field input {
+    height: 48px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 0 15px;
+    background: var(--panel-soft);
+    color: var(--cyan-strong);
+    outline: none;
+}
+
+.auth-field input::placeholder {
+    color: var(--muted);
+}
+
+.auth-field input:focus {
+    border-color: color-mix(in srgb, var(--cyan) 40%, var(--line) 60%);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--cyan) 12%, transparent 88%);
+}
+
+.auth-error {
+    margin: -4px 0 0;
+    color: #ff9d7a;
+    font-size: 0.88rem;
+}
+
+.auth-submit {
+    height: 50px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--cyan) 24%, transparent 76%),
+        color-mix(in srgb, var(--orange) 24%, transparent 76%)
+    );
+    color: var(--cyan-strong);
+    font-weight: 700;
+}
+
+.auth-submit:hover,
+.auth-switch-button:hover {
+    transform: translateY(-1px);
+}
+
+.auth-switch {
+    margin: 18px 0 0;
+    font-size: 0.92rem;
+}
+
+.auth-switch-button {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--cyan-strong);
+    font-weight: 650;
+}
+
+@media (min-width: 960px) {
+    .auth-layout {
+        grid-template-columns: minmax(0, 1.1fr) minmax(380px, 460px);
+        align-items: center;
+    }
+
+    .auth-card {
+        width: 100%;
+    }
+}
+
 @media (min-width: 768px) {
     .app-shell {
         display: grid;

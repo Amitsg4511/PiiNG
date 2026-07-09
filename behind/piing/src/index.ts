@@ -1,31 +1,16 @@
-import Fastify from "fastify";
-import { createServer } from "node:http";
-import { Server } from "socket.io";
+import { app } from "./app.js";
 
-const app = Fastify({
-    logger: true,
-});
-app.get("/", (req, res) => {
-    res.send("hello from server!!");
-});
-// const httpServer = createServer(app.server);
+async function startServer() {
+  const portStr = process.env.PORT || "3001";
+  const PORT = Number(portStr);
 
-const io = new Server(app.server, {
-    cors: {
-        origin: "*",
-    },
-});
+  try {
+    app.listen({ port: PORT });
+    app.log.info(`🚀 Server listening at ${PORT}`);
+  } catch (err) {
+    app.log.error(err);
+    process.exit(1);
+  }
+}
 
-io.on("connection", () => {
-    console.log("connected to websocket");
-});
-
-io.on("connection", (socket) => {
-    console.log("User connected to socket", socket.id);
-
-    socket.on("message", (data) => {
-        io.emit("message", data);
-    });
-});
-
-app.server.listen({ port: 3000 });
+startServer();
